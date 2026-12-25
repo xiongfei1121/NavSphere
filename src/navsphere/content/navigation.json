@@ -611,6 +611,15 @@
           "icon": "/assets/favicon_1798183145992.ico",
           "useDefaultIcon": false,
           "enabled": true
+        },
+        {
+          "id": "site_1798183210697_ey9cq6nxn",
+          "title": "落地IP检测",
+          "href": "https://www.ping0.cc/",
+          "description": "",
+          "icon": "/assets/favicon_1798183192502.png",
+          "useDefaultIcon": false,
+          "enabled": true
         }
       ],
       "subCategories": []
